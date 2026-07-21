@@ -33,7 +33,7 @@ export default function About() {
       id="sobre"
       ref={elementRef}
       data-screen-label="Sobre"
-      className={`relative z-10 max-w-[1100px] mountaineer-mx-auto px-[6vw] py-[100px] flex gap-16 flex-wrap transition-all duration-1000 ease-[cubic-bezier(0.215,0.61,0.355,1)] ${
+      className={`relative z-10 max-w-[1400px] mountaineer-mx-auto px-[9vw] py-[100px] flex gap-14 flex-wrap transition-all duration-1000 ease-[cubic-bezier(0.215,0.61,0.355,1)] ${
         isRevealed ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
       }`}
     >
