@@ -165,10 +165,10 @@ export default function Works() {
   return (
     <section
       id="works"
-      className="relative z-10 max-w-6xl mx-auto px-6vw py-24 md:py-32"
+      className="relative z-10 max-w-[1100px] mountaineer-mx-auto px-[6vw] py-[80px] sm:py-[100px]"
     >
-      <div className="mx-auto flex flex-row items-start justify-between gap-8">
-        <div className="mb-16">
+      <div className="mx-auto flex w-full flex-col gap-12 md:flex-row md:items-start md:justify-between">
+        <div className="mb-8 md:mb-0 md:max-w-[420px]">
           <span
             className="text-sm font-mono"
             style={{ color: "oklch(65% 0.14 250)" }}
@@ -183,7 +183,7 @@ export default function Works() {
           </h2>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div className="grid w-full grid-cols-1 gap-6 md:grid-cols-2">
           {projects.map((project, index) => (
             <WorkCard key={project.id} project={project} index={index + 1} />
           ))}
