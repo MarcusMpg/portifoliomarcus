@@ -45,6 +45,15 @@ const projects: Project[] = [
     githubUrl: "https://github.com/MarcusMpg/Casamento-larissa-rodrigo",
     liveUrl: "https://www.larissaerodrigo.com",
   },
+  {
+    id: 5,
+    title: "Portfólio",
+    description:
+      "Meu portfólio pessoal, com informações sobre mim, meus projetos e minhas habilidades.",
+    tags: ["Next.js", "React", "Tailwind", "TypeScript"],
+    githubUrl: "https://github.com/MarcusMpg/portifoliomarcus",
+    liveUrl: "",
+  }
 ];
 
 function WorkCard({ project, index }: { project: Project; index: number }) {
@@ -154,7 +163,7 @@ function WorkCard({ project, index }: { project: Project; index: number }) {
             <polyline points="15 3 21 3 21 9" />
             <line x1="10" y1="14" x2="21" y2="3" />
           </svg>
-          Demo
+          Acesse 
         </a>
       </div>
     </div>
@@ -165,7 +174,7 @@ export default function Works() {
   return (
     <section
       id="works"
-      className="relative z-10 max-w-[1100px] mountaineer-mx-auto px-[6vw] py-[80px] sm:py-[100px]"
+      className="relative z-10 max-w-full mountaineer-mx-auto px-[6vw] py-[80px] sm:py-[100px]"
     >
       <div className="mx-auto flex w-full flex-col gap-12 md:flex-row md:items-start md:justify-between">
         <div className="mb-8 md:mb-0 md:max-w-[420px]">
